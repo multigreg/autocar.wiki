@@ -1,9 +1,14 @@
+[Installation](https://github.com/multigreg/autocar/blob/main/README.md#installation)
+
+[Settings](#settings)
+
+# Overview
 **Autocar is a plug-in for OmniFocus which adds a ‘Complete and Await Response’ command with automatic naming and tagging of new actions.**
 
 The currently selected actions are marked as complete and corresponding actions are created to represent responses you are waiting for (for example, a reply to an email, or a delivery following an order).
 [[https://github.com/multigreg/autocar/blob/main/Images/A1.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/A2.png]]
-# Overview
+
 ## Run automatically or select options
 The ‘Complete and Await Response’ command runs automatically using the default options for the new actions (defined in the plug-in’s settings).
 

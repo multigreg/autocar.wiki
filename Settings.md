@@ -1,0 +1,69 @@
+The plug-in’s settings control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
+# Changing the settings
+On macOS:
+- Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
+- In the `Resources` folder, open the file `settings.js` in a text editor.
+# List of settings
+## The ‘waiting’ tag of new actions
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `waitTagID` | a string | The OmniFocus ID of the tag. This can be found by using the ‘Copy as Link’ command on the tag. |
+| `waitTagName` | a string | The name of the tag, or part of the name. The nearest match will be used, using the same functionality as the tag selection control in OmniFocus. |
+
+The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both settings are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `applyWaitTag` | `true` or `false` | Whether to apply the chosen ‘waiting’ tag to the new actions. |
+| `placeWaitTagFirst` | `true` or `false` | Whether to place the ‘waiting’ tag before any other tags copied from the completed actions.  |
+ 
+## Tags of the new actions
+The tags of the completed actions can be applied to the corresponding ‘waiting for’ actions. This can be restricted to a specific set of tags.
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `reapplyTags` | `true` or `false` | Whether to apply the tags of each completed action to its corresponding ‘waiting for’ action. |
+| `reappliedTagsFilter` | an array of strings | Only reapply the tags and tag groups specified in this list. Enter tag IDs or names. The tags contained in each tag group (down to the lowest level of the hierarchy) will be automatically included. Enter `[]` for no restrictions. Example: `['People', 'Important', 'g8LToQ3AQpK’]`  |
+
+## Name and note of ‘waiting for’ actions
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `taskNameRules` | an array of strings | A list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied in decreasing order of priority. | 
+
+Each rule can be either:
+- A simple prefix string, which will be inserted before the completed action's name.
+- A regular expression for advanced pattern matching. For each rule, enter a 2-item array containing a RegExp literal for matching and a string for the replacement text). The following examples are included in the plug-in settings file:
+```javascript
+[ /.*?(?:ask|call|email|message)\W+(.+)/i , 'Waiting for reply: $1'],
+[ /.*?(?:order)(?:\s(?:of|for))?\W+(.+)/i , 'Waiting for delivery: $1']
+```
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `noteLink` | `true` or `false` or a string| Whether to add a link to the corresponding completed action in the note of each ‘waiting for’ action. If the value is a text string, it will be included as a prefix to the link. |
+
+## Defer and due dates
+Settings for defer dates:
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `setDeferDate` | `true` or `false` | Whether to set a defer date for the ‘waiting for’ action when the plug-in action is run directly. |
+| `setDeferDateInForm` | `true` or `false` | Whether to preselect a default defer date in the Options dialog. |
+| `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus settings will be used. |
+                      
+There are identical settings for due dates:     
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `setDueDate` | `true` or `false` | Whether to set a due date for the ‘waiting for’ action when the plug-in action is run directly. |
+| `setDueDateInForm` | `true` or `false` | Whether to preselect a default due date in the Options dialog. |
+| `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus settings will be used. |
+
+## Showing the Options dialog for new actions
+
+| variable | value | description |
+| :--- | :--- | :--- |
+| `macShowDialog` | `true` or `false` | Whether to show the Options dialog when running on macOS. |
+| `iOSShowDialog` | `true` or `false` | Whether to show the Options dialog when running on iOS. |

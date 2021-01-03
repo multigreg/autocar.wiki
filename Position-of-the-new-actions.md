@@ -10,6 +10,6 @@ Consider the following multi-step project. Some of the action groups are _sequen
 [[https://github.com/multigreg/autocar/blob/main/Images/E1.png]]
 During the editing stage of the blog post, you need to ask colleagues to review it. Sophia’s approval and feedback is necessary before making final edits. You use ‘Complete and Await Response’ in the normal way; the ‘waiting for response’ action must be marked complete before the ‘Final edits’ action becomes available.
 
-In contrast, you want to let Carlos know he can suggest changes to the text, but you can move forwards without his reply. You then select ’Optional’ in the Options dialog. The ‘waiting for reply…’ action is placed after the entire ‘Prepare a blog post’ sequence. At some point, you will drop the response action if Carlos doesn’t reply.
+In contrast, you want to let Carlos know he can suggest changes to the text, but you can move forwards without his reply. You then select ’Optional’ as the response type in the Options dialog. The ‘waiting for reply…’ action is placed after the entire ‘Prepare a blog post’ sequence. At some point, you will drop the response action if Carlos doesn’t reply.
 [[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]

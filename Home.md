@@ -1,0 +1,42 @@
+**Autocar is a plug-in for OmniFocus which adds a ‘Complete and Await Response’ command with automatic naming and tagging of new actions.**
+
+The currently selected actions are marked as complete and corresponding actions are created to represent responses you are waiting for (for example, a reply to an email, or a delivery following an order).
+[[https://github.com/multigreg/autocar/blob/main/Images/A1.png]]
+[[https://github.com/multigreg/autocar/blob/main/Images/A2.png]]
+# Overview
+## Run automatically or select options
+The ‘Complete and Await Response’ command runs automatically using the default options for the new actions (defined in the plug-in’s settings).
+
+Hold down the ‘Option’ key to display the Options dialog for the new actions. (Due to a bug in OmniFocus for macOS at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key before clicking on ‘Automation’ in the menu bar.)
+[[https://github.com/multigreg/autocar/blob/main/Images/B1.png]]
+## Automatically apply tags
+You can choose to apply the tags of the completed actions to the corresponding ‘waiting for’ actions.
+
+This can be limited to a specific set of tags, for example the ‘People’ tag group and the ‘Important’ tag.
+
+[[https://github.com/multigreg/autocar/blob/main/Images/C1.png]]
+
+Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
+
+## Automatic action names
+The plug-in’s settings include default rules for requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders (‘order’ keyword).
+
+The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog (hold down the ‘Option’ key to open).
+
+The following 9 actions are selected and ‘Complete and Await Response’ is run automatically: 3 separate rules create the names of the new actions.
+[[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
+[[https://github.com/multigreg/autocar/blob/main/Images/D2.png]]
+## Position of the new actions
+New ‘waiting for’ actions are normally placed immediately after their corresponding completed actions.
+
+Some responses can be considered optional and should not block other actions in sequential action groups from becoming available.
+
+In this case, select ‘Optional’ in the Options dialog for the new actions: they will be placed outside of any sequential parent actions groups.
+[[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
+[[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
+## Settings
+The behaviour of the plug-in and the default options for new actions can be customised in the settings of the plug-in.
+
+Available settings include:
+- whether the ‘Complete and Await Response’ command runs automatically or displays the Options dialog (holding the ‘Option’ key inverts this).
+- different behaviours on macOS and iOS for automatic dates and displaying the Options dialog.

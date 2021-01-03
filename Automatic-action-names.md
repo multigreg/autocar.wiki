@@ -32,9 +32,9 @@ const taskNameRules = [
 We have the completed the following requests.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 When the ‘Complete and Await Response’ command is run automatically, the following ‘waiting for’ actions are automatically created.
-[[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
-The ‘Call the building manager…’ and ‘Ask Sophia…’ action names have matched the first rule.
+[[https://github.com/multigreg/autocar/blob/main/Images/D2.png]]
+All the actions in the ‘Messages’ group, except for ‘Call Vanessa’, have matched the first rule and created ‘Waiting for reply from [_person_]: …’ actions. This is because there is a keyword (’to’, ‘about’, ‘for’) or symbol (‘: ’, ‘—‘) between the person’s name and the object of the request.
 
-The ‘Order: printer…’ and ‘Renew order for refill…’ action names have matched the second rule.
+The ‘Call Vanessa' action has matched the second rule and created a ‘Waiting for reply: …’ action.
 
-The final ‘Contact the photographer…’ action name didn’t match any of the complex rules, so the first prefix in the list (‘Waiting for response: ‘) is used.
+The actions in the ‘Orders’ group have matched the third rule and created ‘Waiting for delivery: …’ actions.

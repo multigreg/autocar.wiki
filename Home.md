@@ -18,6 +18,7 @@ This can be limited to a specific set of tags, for example the ‘People’ tag 
 
 Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
 
+[More information](https://github.com/multigreg/autocar/wiki/Automatically-apply-tags)
 ## Automatic action names
 The plug-in’s settings include default rules for requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders (‘order’ keyword).
 
@@ -26,6 +27,8 @@ The first matching rule for each action name is used to create the name of the c
 The following 9 actions are selected and ‘Complete and Await Response’ is run automatically: 3 separate rules create the names of the new actions.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/D2.png]]
+
+[More information](https://github.com/multigreg/autocar/wiki/Automatic-action-names)
 ## Position of the new actions
 New ‘waiting for’ actions are normally placed immediately after their corresponding completed actions.
 
@@ -34,9 +37,11 @@ Some responses can be considered optional and should not block other actions in 
 In this case, select ‘Optional’ in the Options dialog for the new actions: they will be placed outside of any sequential parent actions groups.
 [[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
+
+[More information](https://github.com/multigreg/autocar/wiki/Position-of-the-new-actions)
 ## Settings
-The behaviour of the plug-in and the default options for new actions can be customised in the settings of the plug-in.
+The behaviour of the plug-in and the default options for new actions can be [customised in the settings of the plug-in](https://github.com/multigreg/autocar/wiki/Settings).
 
 Available settings include:
-- whether the ‘Complete and Await Response’ command runs automatically or displays the Options dialog (holding the ‘Option’ key inverts this).
+- whether the ‘Complete and Await Response’ command runs automatically or displays the Options dialog (holding the ‘Option’ key inverts this);
 - different behaviours on macOS and iOS for automatic dates and displaying the Options dialog.

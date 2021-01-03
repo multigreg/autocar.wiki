@@ -1,0 +1,40 @@
+The ‘Complete and Await Response’ command automatically creates a name for each new ‘waiting for’ action based on the name of the corresponding completed action.
+
+The plug-in’s settings contain a list of rules to create new action names:
+- When ‘Complete and Await Response’ runs automatically, the **first matching rule** in the list is applied to each new action. 
+- When there are several rules which can be applied, they are available to **select in the Options dialog** for the new actions.
+
+Types of rules:
+- A **simple rule** is to add a **prefix text** to the name of the completed action. 
+- **Complex rules** use regular expressions (RegExp) to match patterns in completed action names and make text substitutions to create the ‘waiting for’ action names.
+# Plug-in settings
+The `taskNameRules` setting is a list (an array) of rules enclosed in square brackets: either text prefixes or complex rules.
+
+A simple prefix text is entered as a string, eg. `‘Waiting for response: ‘`.
+
+A complex rule is represented by an array with two items separated by a comma:
+- a regular expression literal, which specifies the pattern to match
+- a substitution string, which can include references ($1, $2, …) to the capture groups of the RegExp pattern.
+
+The plug-in comes with the following rules:
+
+```javascript
+const taskNameRules = [
+    [ /.*?(?:ask|call|email|message)\s(?:to\s)?(.+?)(?:\s+(?:to|for|about|regarding|re)\W+|—|\W{2,})(.+)/i , 'Waiting for reply from $1: $2' ],
+    [ /.*?(?:ask|call|email|message)\W+(.+)/i , 'Waiting for reply: $1'],
+    [ /.*?(?:order)(?:\s(?:of|for))?\W+(.+)/i , 'Waiting for delivery: $1'],
+    'Waiting for response: ',
+    'Waiting for: '
+]
+```
+
+## Example
+We have the completed the following requests.
+[[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
+When the plug-in action is run automatically, the following ‘waiting for’ actions are automatically created.
+[[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
+The ‘Call the building manager…’ and ‘Ask Sophia…’ action names have matched the first rule.
+
+The ‘Order: printer…’ and ‘Renew order for refill…’ action names have matched the second rule.
+
+The final ‘Contact the photographer…’ action name didn’t match any of the complex rules, so the first prefix in the list (‘Waiting for response: ‘) is used.

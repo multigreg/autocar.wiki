@@ -39,7 +39,7 @@ New ‘waiting for’ actions are normally placed immediately after their corres
 
 Some responses can be considered optional and should not block other actions in sequential action groups from becoming available.
 
-In this case, select ‘Optional’ in the Options dialog for the new actions: they will be placed outside of any sequential parent actions groups.
+In this case, select ‘Optional’ as the response type in the Options dialog for the new actions: they will be placed outside of any sequential parent actions groups.
 [[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
 

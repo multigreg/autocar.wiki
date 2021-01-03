@@ -50,7 +50,7 @@ Settings for defer dates:
 | variable | value | description |
 | :--- | :--- | :--- |
 | `setDeferDate` | `true` or `false` | Whether to set a defer date for the ‘waiting for’ action when the plug-in action is run directly. |
-| `setDeferDateInForm` | `true` or `false` | Whether to preselect a default defer date in the Options dialog. |
+| `setDeferDateInDialog` | `true` or `false` | Whether to preselect a default defer date in the Options dialog. |
 | `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus settings will be used. |
                       
 There are identical settings for due dates:     
@@ -58,7 +58,7 @@ There are identical settings for due dates:
 | variable | value | description |
 | :--- | :--- | :--- |
 | `setDueDate` | `true` or `false` | Whether to set a due date for the ‘waiting for’ action when the plug-in action is run directly. |
-| `setDueDateInForm` | `true` or `false` | Whether to preselect a default due date in the Options dialog. |
+| `setDueDateInDialog` | `true` or `false` | Whether to preselect a default due date in the Options dialog. |
 | `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus settings will be used. |
 
 ## Showing the Options dialog for new actions

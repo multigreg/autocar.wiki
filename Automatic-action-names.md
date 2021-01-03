@@ -13,8 +13,8 @@ The `taskNameRules` setting is a list (an array) of rules enclosed in square bra
 A simple prefix text is entered as a string, eg. `‘Waiting for response: ‘`.
 
 A complex rule is represented by an array with two items separated by a comma:
-- a regular expression literal, which specifies the pattern to match
-- a substitution string, which can include references ($1, $2, …) to the capture groups of the RegExp pattern.
+- a regular expression literal, which specifies the pattern to match,
+- a substitution string, which can include references (`$1`, `$2`, …) to the capture groups of the RegExp pattern.
 
 The plug-in comes with the following rules:
 
@@ -28,12 +28,17 @@ const taskNameRules = [
 ]
 ```
 
+- Rule 1 matches the pattern ‘… Call [person] about [subject]’ and creates a new action name ‘Waiting for reply from [person]: [subject]’. The keyword before [person] can be: `ask`, `call`, `email`, `message`. The keyword between the [person] and the [subject] can be: `to`, `for`, `about`, `regarding`, `re`, or at least 2 symbols or spaces (for example: `: `, two dashes `—-`, etc), or a long em-dash `—`.
+- Rule 2 is a simplified version of rule 1 used when only the first keyword (eg. ‘Email’) is detected.
+- Rule 3 matches the pattern ‘… Order [something]’ or ‘… Order of/for…’ and creates a ‘Waiting for delivery: [something]’ action name.
+- Rule 4 is a simple prefix used automatically when the previous complex rules don’t apply, and Rule 5 is an alternative which can be selected in the Options dialog.
+
 ## Example
 We have the completed the following requests.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 When the ‘Complete and Await Response’ command is run automatically, the following ‘waiting for’ actions are automatically created.
 [[https://github.com/multigreg/autocar/blob/main/Images/D2.png]]
-All the actions in the ‘Messages’ group, except for ‘Call Vanessa’, have matched the first rule and created ‘Waiting for reply from [_person_]: …’ actions. This is because there is a keyword (’to’, ‘about’, ‘for’) or symbol (‘: ’, ‘—‘) between the person’s name and the object of the request.
+All the actions in the ‘Messages’ group, except for ‘Call Vanessa’, have matched the first rule and created ‘Waiting for reply from [_person_]: …’ actions. This is because there is a keyword (’to’, ‘about’, ‘for’) or symbol (‘: ’, ‘—‘) between the person’s name and the subject of the request.
 
 The ‘Call Vanessa' action has matched the second rule and created a ‘Waiting for reply: …’ action.
 

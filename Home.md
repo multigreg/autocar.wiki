@@ -12,7 +12,7 @@ The currently selected actions are marked as complete and corresponding actions 
 ## Run automatically or select options
 The ‘Complete and Await Response’ command runs automatically using the default options for the new actions (defined in the plug-in’s settings).
 
-Hold down the ‘Option’ key to display the Options dialog for the new actions. (Due to a bug in OmniFocus for macOS at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key before clicking on ‘Automation’ in the menu bar.)
+Hold down the ‘Option’ key to display the Options dialog for the new actions. (Due to a bug in OmniFocus for macOS at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key before clicking on ‘Automation’ in the menu bar. Using the toolbar icon works normally.)
 [[https://github.com/multigreg/autocar/blob/main/Images/B1.png]]
 ## Automatically apply tags
 You can choose to apply the tags of the completed actions to the corresponding ‘waiting for’ actions.
@@ -25,7 +25,9 @@ Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are ap
 
 [More information](https://github.com/multigreg/autocar/wiki/Automatically-apply-tags)
 ## Automatic action names
-The plug-in’s settings include default rules for requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders (‘order’ keyword).
+The plug-in’s settings include rules for creating the name of a ‘waiting for’ action based on the corresponding completed action. Any number of rules can be added and customised to individual workflows.
+
+By default, rules are included for making requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders for delivery (using the ‘order’ keyword), as well as generic prefixes like ‘Waiting for response: 
 
 The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog (hold down the ‘Option’ key to open).
 

@@ -31,7 +31,7 @@ const taskNameRules = [
 ## Example
 We have the completed the following requests.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
-When the plug-in action is run automatically, the following ‘waiting for’ actions are automatically created.
+When the ‘Complete and Await Response’ command is run automatically, the following ‘waiting for’ actions are automatically created.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 The ‘Call the building manager…’ and ‘Ask Sophia…’ action names have matched the first rule.
 

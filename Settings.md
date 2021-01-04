@@ -33,12 +33,19 @@ The tags of the completed actions can be applied to the corresponding ‘waiting
 | `taskNameRules` | an array of strings | A list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied in decreasing order of priority. | 
 
 Each rule can be either:
-- A simple prefix string, which will be inserted before the completed action's name.
-- A regular expression for advanced pattern matching. For each rule, enter a 2-item array containing a RegExp literal for matching and a string for the replacement text). The following examples are included in the plug-in settings file:
+- A simple prefix string, which will be inserted before the name of the completed action. For example: `'Waiting for reply: '`
+- A complex rule which uses a regular expression for advanced pattern matching. For each rule, enter a 2-item array containing a RegExp literal for matching and a string for the replacement text).
+
+Example:
 ```javascript
-[ /.*?(?:ask|call|email|message)\W+(.+)/i , 'Waiting for reply: $1'],
-[ /.*?(?:order)(?:\s(?:of|for))?\W+(.+)/i , 'Waiting for delivery: $1']
+const taskNameRules = [
+    [ /.*?(?:ask|call|email|message)\W+(.+)/i , 'Waiting for reply: $1'],
+    'Waiting for response: '
+]
+
 ```
+
+More details on rules in: [Automatic action names](https://github.com/multigreg/autocar/wiki/Automatic-action-names)
 
 | variable | value | description |
 | :--- | :--- | :--- |

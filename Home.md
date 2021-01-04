@@ -27,7 +27,7 @@ Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are ap
 ## Automatic action names
 The plug-in’s settings include rules for creating the name of a ‘waiting for’ action based on the corresponding completed action. Any number of rules can be added and customised to individual workflows.
 
-By default, rules are included for making requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders for delivery (using the ‘order’ keyword), as well as generic prefixes like ‘Waiting for response: 
+By default, rules are included for making requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’) and placing orders for delivery (using the ‘order’ keyword), as well as generic prefixes like ‘Waiting for response:’. 
 
 The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog (hold down the ‘Option’ key to open).
 

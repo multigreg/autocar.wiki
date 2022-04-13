@@ -1,9 +1,9 @@
-The plug-in’s settings control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
-# Changing the settings
+The plug-in’s preferences control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
+# Changing the preferences
 On macOS:
 - Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
-- In the `Resources` folder, open the file `settings.js` in a text editor.
-# List of settings
+- In the `Resources` folder, open the file `Autocar preferences.txt` in a text editor.
+# List of preferences
 ## The ‘waiting’ tag of new actions
 
 | variable | value | description |
@@ -11,7 +11,7 @@ On macOS:
 | `waitTagID` | a string | The OmniFocus ID of the tag. This can be found by using the ‘Copy as Link’ command on the tag. |
 | `waitTagName` | a string | The name of the tag, or part of the name. The nearest match will be used, using the same functionality as the tag selection control in OmniFocus. |
 
-The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both settings are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
+The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both preferences are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
 
 | variable | value | description |
 | :--- | :--- | :--- |
@@ -52,21 +52,21 @@ More details on rules in: [Automatic action names](https://github.com/multigreg/
 | `noteLink` | `true` or `false` or a string| Whether to add a link to the corresponding completed action in the note of each ‘waiting for’ action. If the value is a text string, it will be included as a prefix to the link. |
 
 ## Defer and due dates
-Settings for defer dates:
+Preferences for defer dates:
 
 | variable | value | description |
 | :--- | :--- | :--- |
 | `setDeferDate` | `true` or `false` | Whether to set a defer date for the ‘waiting for’ action when the plug-in action is run directly. |
 | `setDeferDateInDialog` | `true` or `false` | Whether to preselect a default defer date in the Options dialog. |
-| `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus settings will be used. |
+| `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus preferences will be used. |
                       
-There are identical settings for due dates:     
+There are identical preferences for due dates:     
 
 | variable | value | description |
 | :--- | :--- | :--- |
 | `setDueDate` | `true` or `false` | Whether to set a due date for the ‘waiting for’ action when the plug-in action is run directly. |
 | `setDueDateInDialog` | `true` or `false` | Whether to preselect a default due date in the Options dialog. |
-| `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus settings will be used. |
+| `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus preferences will be used. |
 
 ## Showing the Options dialog for new actions
 

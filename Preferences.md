@@ -1,8 +1,20 @@
 The plug-in’s preferences control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
 # Changing the preferences
-On macOS:
+## On macOS:
 - Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
 - In the `Resources` folder, open the file `Autocar preferences.txt` in a text editor.
+
+## On iOS:
+The iOS Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the preferences file. In OmniFocus:
+1) In Settings, enable ‘Developer Mode’.
+2) On the Home screen, tap on the Automation icon and tap 'Automation Console’.
+3) Paste and run the following command:
+`PlugIn.find("com.multigreg.omnifocus.autocar").library("autocarLib").settingsFileSaveAs()`
+4) When the ’Save As’ sheet opens, navigate to the folder which contains the plug-in (file `autocar.omnifocusjs`).
+
+When the plug-in loads with OmniFocus (on both iOS and macOS), it will use the preferences file present in the same folder as the plug-in; if it is not found it will use the preferences file inside the plug-in package.
+
+
 # List of preferences
 ## The ‘waiting’ tag of new actions
 
@@ -48,7 +60,13 @@ More details on available rule types in: [Automatic action names](https://github
 ### Examples of custom notes
 `noteLink = '${timestamp("Full", "Short")} — completed: ${link}’`
 
-`noteLink = '${timestamp("E d MMM, HH:mm")} — completed: ${link}'`
+`noteLink = '${timestamp("E d MMM, HH:mm")} — completed: ${link}’`
+
+
+The `link` variable contains the OmniFocus URL to the completed action.
+The `timestamp()` method takes either:
+- an argument for the date format and, optionally, an argument for the hour format — possible values are: `"Short"`, `"Medium"`, `"Long"`, `”Full”` which correspond to the system settings;
+- a string specifying the entire format of the date and/or time; see the [Omni Automation withFormat() documentation](https://omni-automation.com/shared/formatter-date.html).
 
 ## Defer and due dates
 Preferences for defer dates:

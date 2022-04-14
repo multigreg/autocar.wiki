@@ -21,7 +21,7 @@ This can be limited to a specific set of tags, for example the ‘People’ tag 
 
 [[https://github.com/multigreg/autocar/blob/main/Images/C1.png]]
 
-Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
+Only ‘Carlos’, which is a tag under ‘People’, is applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
 
 [More information](https://github.com/multigreg/autocar/wiki/Automatically-apply-tags)
 ## Reference to the completed action in the note

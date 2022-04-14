@@ -1,10 +1,10 @@
 The plug-in’s preferences control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
 # Changing the preferences
-## On macOS:
+## On macOS
 - Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
 - In the `Resources` folder, open the file `Autocar preferences.txt` in a text editor.
 
-## On iOS:
+## On iOS
 The iOS Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the preferences file. In OmniFocus:
 1) In Settings, enable ‘Developer Mode’.
 2) On the Home screen, tap on the Automation icon and tap 'Automation Console’.

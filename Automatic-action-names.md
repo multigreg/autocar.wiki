@@ -39,13 +39,17 @@ Search for keywords before the ‘what’ and the ‘who’ in the action name, 
 
 `rule.whatWho("order", "from|on", "Waiting for delivery from $<who>: $<what>")`
 ## Custom Regular Expression
-Provide a regular expression literal for pattern matching and a string for the replacement text.
+Call `rule.customRegex()`. Provide a regular expression literal for pattern matching and a string for the replacement text.
 ```
 // RegExp rule for completing 'Waiting for: …' actions, returns the same name
 rule.customRegex(/(Waiting for.*?:( .+)?)/i, "$1”)
 ```
 ## Custom function
-Provide a custom JavaScript function which takes the completed action as its argument and returns the action name or `null`, and optionally a label which will appear in the rule list in the Options dialog.
+Call `rule.customFunction()`. Provide as argument a custom JavaScript function which:
+- takes the completed action (task) as its argument;
+- returns the ‘waiting for’ action name or `null` to indicate that the rule doesn’t match.
+
+Optionally, the second argument is a label which will appear in the rule list in the Options dialog.
 
 Simplified example:
 ```

@@ -8,7 +8,7 @@ The plug-in’s settings contain a list of rules to create new action names:
 Types of rules:
 - A **simple rule** is to add a **prefix text** to the name of the completed action. 
 - **Complex rules** use regular expressions (RegExp) to match patterns in completed action names and make text substitutions to create the ‘waiting for’ action names.
-# Plug-in settings
+## Plug-in settings
 The `taskNameRules` setting is a list (an array) of rules enclosed in square brackets: either text prefixes or complex rules.
 
 A simple prefix text is entered as a string, eg. `‘Waiting for response: ‘`.
@@ -34,7 +34,7 @@ const taskNameRules = [
 - Rule 3 matches the pattern ‘… Order [something]’ or ‘… Order of/for…’ and creates a ‘Waiting for delivery: [something]’ action name.
 - Rule 4 is a simple prefix used automatically when the previous complex rules don’t apply, and Rule 5 is an alternative which can be selected in the Options dialog.
 
-## Example
+### Example
 We have the completed the following requests.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 When the ‘Complete and Await Response’ command is run automatically, the following ‘waiting for’ actions are created.

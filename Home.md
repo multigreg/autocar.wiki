@@ -1,6 +1,6 @@
 [Installation](https://github.com/multigreg/autocar/blob/main/README.md#installation)
 
-[Settings](#settings)
+[Preferences](#preferences)
 
 # Overview
 **Autocar is a plug-in for OmniFocus which adds a ‘Complete and Await Response’ command with automatic naming and tagging of new actions.**
@@ -24,6 +24,10 @@ This can be limited to a specific set of tags, for example the ‘People’ tag 
 Only ‘Carlos’, which is a tag under ‘People’, and ‘Important’ are applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
 
 [More information](https://github.com/multigreg/autocar/wiki/Automatically-apply-tags)
+## Reference to the completed action in the note
+The note of the new ‘waiting for’ action will contain a link to the corresponding completed action, and the date and time when it was completed.
+
+In [Preferences](#preferences) you can turn this behaviour off and customise the format of the date and time label.
 ## Automatic action names
 The plug-in’s settings include rules for creating the name of a ‘waiting for’ action based on the corresponding completed action. Any number of rules can be added and customised to individual workflows.
 
@@ -46,9 +50,9 @@ In this case, select ‘Optional’ as the response type in the Options dialog f
 [[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
 
 [More information](https://github.com/multigreg/autocar/wiki/Position-of-the-new-actions)
-## Settings
-The behaviour of the plug-in and the default options for new actions can be [customised in the settings of the plug-in](https://github.com/multigreg/autocar/wiki/Settings).
+## Preferences
+The behaviour of the plug-in and the default options for new actions can be [customised in the preferences of the plug-in](https://github.com/multigreg/autocar/wiki/Preferences).
 
-Available settings include:
+Available preferences include:
 - whether the ‘Complete and Await Response’ command runs automatically or displays the Options dialog (holding the ‘Option’ key inverts this);
 - different behaviours on macOS and iOS for automatic dates and displaying the Options dialog.

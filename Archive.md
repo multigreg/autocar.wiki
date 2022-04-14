@@ -1,3 +1,4 @@
+# Action name rules syntax in pre-release version
 The ‘Complete and Await Response’ command automatically creates a name for each new ‘waiting for’ action based on the name of the corresponding completed action.
 
 The plug-in’s settings contain a list of rules to create new action names:

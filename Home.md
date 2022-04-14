@@ -49,7 +49,7 @@ In this case, select ‘Optional’ as the response type in the Options dialog f
 [[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
 
-[More information](https://github.com/multigreg/autocar/wiki/Position-of-the-new-actions)
+[More information](https://github.com/multigreg/autocar/wiki/Position-of-new-actions)
 ## Preferences
 The behaviour of the plug-in and the default options for new actions can be [customised in the preferences of the plug-in](https://github.com/multigreg/autocar/wiki/Preferences).
 

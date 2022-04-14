@@ -57,6 +57,7 @@ More details on available rule types in: [Automatic action names](https://github
 | variable | value | description |
 | :--- | :--- | :--- |
 | `noteLink` | `true` or `false` or a string| Whether to add a link and timestamp to the corresponding completed action in the note of each ‘waiting for’ action. `true` uses the default format for the note. A text string specifies a custom note content and format of the timestamp. |
+| `transferNote`| `true` or `false` | Whether to transfer the note of the completed action to the 'waiting for' action (as plain text, due to a limitation of the OmniFocus API). |
 ### Examples of custom notes
 `noteLink = '${timestamp("Full", "Short")} — completed: ${link}’`
 

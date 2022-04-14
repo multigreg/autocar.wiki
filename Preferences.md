@@ -26,30 +26,29 @@ The tags of the completed actions can be applied to the corresponding ‘waiting
 | `reapplyTags` | `true` or `false` | Whether to apply the tags of each completed action to its corresponding ‘waiting for’ action. |
 | `reappliedTagsFilter` | an array of strings | Only reapply the tags and tag groups specified in this list. Enter tag IDs or names. The tags contained in each tag group (down to the lowest level of the hierarchy) will be automatically included. Enter `[]` for no restrictions. Example: `['People', 'Important', 'g8LToQ3AQpK’]`  |
 
-## Name and note of ‘waiting for’ actions
+## Names of ‘waiting for’ actions
+The preferences text file can contain a list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied to each action in order and the first matching rule is used.
 
-| variable | value | description |
-| :--- | :--- | :--- |
-| `taskNameRules` | an array of strings | A list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied in decreasing order of priority. | 
-
-Each rule can be either:
-- A simple prefix string, which will be inserted before the name of the completed action. For example: `'Waiting for reply: '`
-- A complex rule which uses a regular expression for advanced pattern matching. For each rule, enter a 2-item array containing a RegExp literal for matching and a string for the replacement text).
-
-Example:
-```javascript
-const taskNameRules = [
-    [ /.*?(?:ask|call|email|message)\W+(.+)/i , 'Waiting for reply: $1'],
-    'Waiting for response: '
-]
+Rules are specified by calling rule types and specifying parameters. For example:
 
 ```
+// For pattern: 'Email abc', returns 'Waiting for reply: abc'
+rule.keyword("call|ask|email|message", "Waiting for reply: $<what>”)
 
-More details on rules in: [Automatic action names](https://github.com/multigreg/autocar/wiki/Automatic-action-names)
+// add a prefix text, applied if no other rule matches
+rule.prefix("Waiting for response: “)
+```
 
+
+More details on available rule types in: [Automatic action names](https://github.com/multigreg/autocar/wiki/Automatic-action-names)
+## Notes of ‘waiting for’ actions
 | variable | value | description |
 | :--- | :--- | :--- |
-| `noteLink` | `true` or `false` or a string| Whether to add a link to the corresponding completed action in the note of each ‘waiting for’ action. If the value is a text string, it will be included as a prefix to the link. |
+| `noteLink` | `true` or `false` or a string| Whether to add a link and timestamp to the corresponding completed action in the note of each ‘waiting for’ action. `true` uses the default format for the note. A text string specifies a custom note content and format of the timestamp. |
+### Examples of custom notes
+`noteLink = '${timestamp("Full", "Short")} — completed: ${link}’`
+
+`noteLink = '${timestamp("E d MMM, HH:mm")} — completed: ${link}'`
 
 ## Defer and due dates
 Preferences for defer dates:

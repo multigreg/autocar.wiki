@@ -1,1 +1,48 @@
-__[Coming soon: documentation of new rules syntax in version 1.0]__
+__[Page under construction]__
+
+The preferences text file can contain rules to create the name of each ‘waiting for’ action based on its corresponding completed action. The rules are applied in order to each completed action and the first matching rule is used.
+
+## Simple prefix
+`rule.prefix("Waiting for response: “)`
+
+Use at the end of the list of rules, in case more specific rules have not been matched.
+## Basic keyword search
+```
+// For pattern: 'Email abc', returns 'Waiting for reply: abc'
+rule.keyword("call|ask|email|message", "Waiting for reply: $<what>")
+```
+## Tag-based rule
+The rule is triggered when specified tags are present on the action.
+```
+// For pattern: 'abc #call #Mike', returns 'Waiting for reply from Mike: abc'
+rule.usingTags(
+    ["call", "Call"],
+    ["people", "People"],
+    "Waiting for reply: ${what}",
+    "Waiting for reply from ${who}: ${what}",
+    true
+)
+```
+## ‘Who-What’ rule
+Search for keywords before the ‘who’ and the ‘what’ in the action name, in that order.
+
+```
+// For pattern: 'Call Sophia about abc' or 'Call to Sophia: abc', returns 'Waiting for reply from Sophia: abc'
+rule.whoWhat(
+    "(call|ask|email|message)( to)?",
+    "about|regarding|re|for",
+    "Waiting for reply from $<who>: $<what>"
+)
+```
+## ‘What-Who’ rule
+Search for keywords before the ‘what’ and the ‘who’ in the action name, in that order.
+
+`rule.whatWho("order", "from|on", "Waiting for delivery from $<who>: $<what>")`
+## Custom Regular Expression
+Provide a regular expression literal for pattern matching and a string for the replacement text.
+```
+// RegExp rule for completing 'Waiting for: …' actions, returns the same name
+rule.customRegex(/(Waiting for.*?:( .+)?)/i, "$1”)
+```
+## Custom function
+Provide a custom JavaScript function which takes the completed action as its argument and returns the action name or null, and optionally a label for the Options dialog.

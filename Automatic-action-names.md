@@ -45,4 +45,18 @@ Provide a regular expression literal for pattern matching and a string for the r
 rule.customRegex(/(Waiting for.*?:( .+)?)/i, "$1”)
 ```
 ## Custom function
-Provide a custom JavaScript function which takes the completed action as its argument and returns the action name or null, and optionally a label for the Options dialog.
+Provide a custom JavaScript function which takes the completed action as its argument and returns the action name or `null`, and optionally a label which will appear in the rule list in the Options dialog.
+
+Simplified example:
+```
+const myRule = (task) => {
+    // check for some properties of the task
+    if task.name {
+        return `Waiting for reply: ${task.name}`
+    }
+}
+rule.customFunction(
+    myRule,
+    "Waiting for reply: …"
+)
+```

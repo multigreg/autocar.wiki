@@ -12,7 +12,7 @@ Use at the end of the list of rules, in case more specific rules have not been m
 rule.keyword("call|ask|email|message", "Waiting for reply: $<what>")
 ```
 ## Tag-based rule
-The rule is triggered when specified tags are present on the action.
+The rule is triggered when specified tags are present on the action. When a tag group is specified, all the tags it contains are used.
 ```
 // For pattern: 'abc #call #Mike', returns 'Waiting for reply from Mike: abc'
 rule.usingTags(

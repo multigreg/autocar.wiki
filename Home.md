@@ -35,7 +35,7 @@ By default, rules are included for making requests to other people (using the ke
 
 The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog (hold down the ‘Option’ key to open).
 
-The following 9 actions are selected and ‘Complete and Await Response’ is run automatically: 3 separate rules create the names of the new actions.
+The following 7 actions are selected and ‘Complete and Await Response’ is run automatically: 5 separate rules create the names of the new actions.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]
 [[https://github.com/multigreg/autocar/blob/main/Images/D2.png]]
 

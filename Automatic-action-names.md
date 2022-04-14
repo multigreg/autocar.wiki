@@ -1,9 +1,7 @@
-__[Page under construction]__
-
 The ‘Complete and Await Response’ command automatically creates a name for each new ‘waiting for’ action based on the name of the corresponding completed action.
 
-The preferences text file can contain a list of rules to create new action names:
-- When ‘Complete and Await Response’ runs automatically, the **first matching rule** in the list is applied to each new action. 
+The [Preferences](#preferences) text file can contain a list of rules to create new action names:
+- When ‘Complete and Await Response’ runs automatically, the **first matching rule** in the list is applied to each new action. Therefore the rules should usually be ordered from most to least specific.
 - When there are several rules which can be applied, they are available to **select in the Options dialog** for the new actions.
 # Rule types
 ## Simple prefix

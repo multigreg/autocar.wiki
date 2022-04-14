@@ -1,7 +1,11 @@
 __[Page under construction]__
 
-The preferences text file can contain rules to create the name of each ‘waiting for’ action based on its corresponding completed action. The rules are applied in order to each completed action and the first matching rule is used.
+The ‘Complete and Await Response’ command automatically creates a name for each new ‘waiting for’ action based on the name of the corresponding completed action.
 
+The preferences text file can contain a list of rules to create new action names:
+- When ‘Complete and Await Response’ runs automatically, the **first matching rule** in the list is applied to each new action. 
+- When there are several rules which can be applied, they are available to **select in the Options dialog** for the new actions.
+# Rule types
 ## Simple prefix
 `rule.prefix("Waiting for response: “)`
 

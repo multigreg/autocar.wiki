@@ -36,7 +36,7 @@ The tags of the completed actions can be applied to the corresponding ‘waiting
 | variable | value | description |
 | :--- | :--- | :--- |
 | `reapplyTags` | `true` or `false` | Whether to apply the tags of each completed action to its corresponding ‘waiting for’ action. |
-| `reappliedTagsFilter` | an array of strings | Only reapply the tags and tag groups specified in this list. Enter tag IDs or names. The tags contained in each tag group (down to the lowest level of the hierarchy) will be automatically included. Enter `[]` for no restrictions. Example: `['People', 'Important', 'g8LToQ3AQpK’]`  |
+| `reappliedTagsFilter` | an array of strings | Only reapply the tags specified in this list. Enter tag IDs or names. The tags contained in each tag group (down to the lowest level of the hierarchy) will be automatically included. Enter `[]` for no restrictions. Example: `['People', 'Important', 'g8LToQ3AQpK’]`  |
 
 ## Names of ‘waiting for’ actions
 The preferences text file can contain a list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied to each action in order and the first matching rule is used.

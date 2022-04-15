@@ -17,11 +17,11 @@ Hold down the ‘Option’ key to display the Options dialog for the new actions
 ## Automatically apply tags
 You can choose to apply the tags of the completed actions to the corresponding ‘waiting for’ actions.
 
-This can be limited to a specific set of tags. By default, tags under a ‘People’ tag group are used (see [tag preferences](https://github.com/multigreg/autocar/wiki/Preferences#tags-of-the-new-actions)).
+This can be limited to a specific set of tags. By default, tags under ‘people’ and ‘businesses’ tag groups are used (see [tag preferences](https://github.com/multigreg/autocar/wiki/Preferences#tags-of-the-new-actions)).
 
 [[https://github.com/multigreg/autocar/blob/main/Images/C1.png]]
 
-Only ’Sophia’, which is a tag under ‘People’, is applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
+Only ’Sophia’, which is a tag under ‘people’, is applied to the new ‘waiting for’ action (by default the ‘Waiting’ tag is also applied to all new actions).
 
 [More information](https://github.com/multigreg/autocar/wiki/Automatically-apply-tags)
 ## Reference to the completed action in the note

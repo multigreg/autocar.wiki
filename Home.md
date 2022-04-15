@@ -37,7 +37,7 @@ By default, rules are included for:
 * placing orders for delivery (using the ‘order’ keyword or tag);
 * the generic prefix ‘Waiting for response: ’ will be used if no keywords or tags are found. 
 
-The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog (hold down the ‘Option’ key to open).
+The first matching rule for each action name is used to create the name of the corresponding ‘waiting for’ action. A different matching rule can be selected in the Options dialog ([hold down the ‘Option’ key to open](https://github.com/multigreg/autocar/wiki#run-automatically-or-select-options)).
 
 The following 7 actions are selected and ‘Complete and Await Response’ is run automatically: 5 separate rules create the names of the new actions.
 [[https://github.com/multigreg/autocar/blob/main/Images/D1.png]]

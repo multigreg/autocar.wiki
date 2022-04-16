@@ -51,7 +51,6 @@ Some responses can be considered optional and should not block other actions in 
 
 In this case, select ‘Optional’ as the response type in the Options dialog for the new actions: they will be placed outside of any sequential parent action groups.
 [[https://github.com/multigreg/autocar/blob/main/Images/E2.png]]
-[[https://github.com/multigreg/autocar/blob/main/Images/E3.png]]
 
 [More information](https://github.com/multigreg/autocar/wiki/Position-of-new-actions)
 ## Preferences

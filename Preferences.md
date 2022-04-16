@@ -65,7 +65,7 @@ More details on available rule types in: [Automatic action names](https://github
 
 
 The `link` variable contains the OmniFocus URL to the completed action.
-The `timestamp()` method takes either:
+The `timestamp()` function takes either:
 - an argument for the date format and, optionally, an argument for the hour format — possible values are: `"Short"`, `"Medium"`, `"Long"`, `”Full”` which correspond to the system settings;
 - a string specifying the entire format of the date and/or time; see the [Omni Automation withFormat() documentation](https://omni-automation.com/shared/formatter-date.html).
 

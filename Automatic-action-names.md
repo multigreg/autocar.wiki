@@ -1,6 +1,6 @@
 The ‘Complete and Await Response’ command automatically creates a name for each new ‘waiting for’ action based on the name of the corresponding completed action.
 
-The [Preferences](#preferences) text file can contain a list of rules to create new action names:
+The [Preferences](https://github.com/multigreg/autocar/wiki/Preferences) text file can contain a list of rules to create new action names:
 - When ‘Complete and Await Response’ runs automatically, the **first matching rule** in the list is applied to each completed action. Therefore the rules should usually be ordered from most to least specific.
 - When there are several rules which can be applied, they are available to **select in the Options dialog** for the new actions.
 # Rule types
@@ -15,7 +15,7 @@ Use at the end of the list of rules, in case more specific rules have not been m
 | :--- | :--- |
 | eBay listing | Waiting for response: eBay listing |
 ## Basic keyword search
-If one of the specified keywords are used, the text that follows is used in the ‘waiting for’ action name. Use a space or [punctuation](https://github.com/multigreg/autocar/wiki/Automatic-action-names/_edit#punctuation) after the keyword.  
+If one of the specified keywords are used, the text that follows is used in the ‘waiting for’ action name. Use a space or [punctuation](#punctuation) after the keyword.  
 ```
 rule.keyword("call|ask|email|message", "Waiting for reply: $<what>")
 ```
@@ -41,7 +41,7 @@ rule.usingTags(
 | :--- | :--- |
 | abc [call] [Sophia] | Waiting for reply from Sophia: abc |
 ## ‘Who-What’ rule
-This rule searches for keywords (or [punctuation](https://github.com/multigreg/autocar/wiki/Automatic-action-names/_edit#punctuation)) before the ‘who’ and the ‘what’ in the action name, in that order.
+This rule searches for keywords (or [punctuation](#punctuation)) before the ‘who’ and the ‘what’ in the action name, in that order.
 
 ```
 rule.whoWhat(
@@ -57,7 +57,7 @@ rule.whoWhat(
 | Email to Sophia: abc | Waiting for reply from Sophia: abc |
 | Email @Sophia: abc | Waiting for reply from Sophia: abc |
 ## ‘What-Who’ rule
-This rule searches for keywords (or [punctuation](https://github.com/multigreg/autocar/wiki/Automatic-action-names/_edit#punctuation)) before the ‘what’ and the ‘who’ in the action name, in that order.
+This rule searches for keywords (or [punctuation](#punctuation)) before the ‘what’ and the ‘who’ in the action name, in that order.
 
 `rule.whatWho("order", "from|on", "Waiting for delivery from $<who>: $<what>”)`
 

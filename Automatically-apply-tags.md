@@ -1,4 +1,4 @@
-The ‘Complete and Await Response’ command can apply the tags of the completed actions to the corresponding ‘waiting for’ actions. This can be selected in the Options dialog (press the ‘Option’ key when running the command) or made the automatic behaviour in the plug-in’s settings.
+The ‘Complete and Await Response’ command can apply the tags of the completed actions to the corresponding ‘waiting for’ actions. This can be selected in the Options dialog (press the ‘Option’ key when running the command) or made the automatic behaviour in the plug-in’s preferences.
 
 In the preferences, you can limit this to a specific set of tags in your OmniFocus tag hierarchy, so that only the tags which are relevant to ‘waiting for’ actions are applied.
 
@@ -9,10 +9,10 @@ In the preferences, you can specify multiple tags or tag groups as the filter. F
 # Example
 1. In settings, the ‘people’ and ‘businesses’ tag groups are specified as the filter:
 
-   `const reappliedTagsFilter = [ “people", “businesses" ]`
+   `reappliedTagsFilter = [ "people", "businesses" ]`
 2. The tags are automatically applied to the new ‘waiting for’ actions with this setting:
 
-   `const reapplyTags = true`
+   `reapplyTags = true`
 3. Actions to make requests to three people are tagged as follows:
 [[https://github.com/multigreg/autocar/blob/main/Images/A1.png]]
    ‘Sophia’, ‘Carlos’, and ‘Vanessa’ are tags under the ‘people’ tag group.

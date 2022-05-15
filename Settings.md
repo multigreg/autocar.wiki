@@ -1,31 +1,33 @@
-The plug-in’s preferences control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
-# Changing the preferences
+The plug-in’s settings control the behaviour of the ‘Complete and Await Response’ command and the default options for the new actions.
+# Changing the settings
 ## On macOS
 - Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
-- In the `Resources` folder, open the file `Autocar preferences.txt` in a text editor.
+- In the `Resources` folder, open the file `Autocar settings.txt` in a text editor.
 
 ## On iOS
-The iOS Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the preferences file. In OmniFocus:
+The iOS Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the settings file. 
+
+In OmniFocus:
 1) In Settings, enable ‘Developer Mode’.
 2) On the Home screen, tap on the Automation icon and tap 'Automation Console’.
 3) Paste and run the following command:
-`PlugIn.find("com.multigreg.omnifocus.autocar").library("autocarLib").settingsFileSaveAs()`
+`PlugIn.find("com.multigreg.omnifocus.autocar").library(“settingsLib").settingsFileSaveAs()`
 4) When the ’Save As’ sheet opens, navigate to the folder which contains the plug-in (file `autocar.omnifocusjs`).
 
-When the plug-in loads with OmniFocus (on both iOS and macOS), it will use the preferences file present in the same folder as the plug-in; if it is not found it will use the preferences file inside the plug-in package.
+When the plug-in loads with OmniFocus (on both iOS and macOS), it will use the settings file present in the same folder as the plug-in; if it is not found it will use the settings file inside the plug-in package.
 
 
-# List of preferences
+# List of settings
 ## The ‘waiting’ tag of new actions
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `waitTagID` | a string | The OmniFocus ID of the tag. This can be found by using the ‘Copy as Link’ command on the tag. |
 | `waitTagName` | a string | The name of the tag, or part of the name. The nearest match will be used, using the same functionality as the tag selection control in OmniFocus. |
 
-The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both preferences are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
+The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both settings are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `applyWaitTag` | `true` or `false` | Whether to apply the chosen ‘waiting’ tag to the new actions. |
 | `placeWaitTagFirst` | `true` or `false` | Whether to place the ‘waiting’ tag before any other tags copied from the completed actions.  |
@@ -33,13 +35,13 @@ The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `w
 ## Tags of the new actions
 The tags of the completed actions can be applied to the corresponding ‘waiting for’ actions. This can be restricted to a specific set of tags.
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `reapplyTags` | `true` or `false` | Whether to apply the tags of each completed action to its corresponding ‘waiting for’ action. |
 | `reappliedTagsFilter` | an array of strings | Only reapply the tags specified in this list. Enter tag IDs or names. The tags contained in each tag group (down to the lowest level of the hierarchy) will be automatically included. Enter `[]` for no restrictions. Example: `['People', 'Important', 'g8LToQ3AQpK’]`  |
 
 ## Names of ‘waiting for’ actions
-The preferences text file can contain a list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied to each action in order and the first matching rule is used.
+The settings text file can contain a list of rules to create the name of each ‘waiting for’ action based on the name of the corresponding completed action. The rules are applied to each action in order and the first matching rule is used.
 
 Rules are specified by calling rule types and specifying parameters. For example:
 
@@ -54,7 +56,7 @@ rule.prefix("Waiting for response: “)
 
 More details on available rule types in: [Automatic action names](https://github.com/multigreg/autocar/wiki/Automatic-action-names)
 ## Notes of ‘waiting for’ actions
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `noteLink` | `true` or `false` or a string| Whether to add a link and timestamp to the corresponding completed action in the note of each ‘waiting for’ action. `true` uses the default format for the note. A text string specifies a custom note content and format of the timestamp. |
 | `transferNote`| `true` or `false` | Whether to transfer the note of the completed action to the 'waiting for' action (as plain text, due to a limitation of the OmniFocus API). |
@@ -70,25 +72,25 @@ The `timestamp()` function takes either:
 - a string specifying the entire format of the date and/or time; see the [Omni Automation withFormat() documentation](https://omni-automation.com/shared/formatter-date.html).
 
 ## Defer and due dates
-Preferences for defer dates:
+Settings for defer dates:
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `setDeferDate` | `true` or `false` | Whether to set a defer date for the ‘waiting for’ action when the plug-in action is run directly. |
 | `setDeferDateInDialog` | `true` or `false` | Whether to preselect a default defer date in the Options dialog. |
-| `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus preferences will be used. |
+| `deferDaysLater` | an integer number | The number of days from now for the defer date. The default time for defer dates in OmniFocus preferences/settings will be used. |
                       
-There are identical preferences for due dates:     
+There are identical settings for due dates:     
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `setDueDate` | `true` or `false` | Whether to set a due date for the ‘waiting for’ action when the plug-in action is run directly. |
 | `setDueDateInDialog` | `true` or `false` | Whether to preselect a default due date in the Options dialog. |
-| `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus preferences will be used. |
+| `dueDaysLater` | an integer number | The number of days from now for the due date. The default time for due dates in OmniFocus preferences/settings will be used. |
 
 ## Showing the Options dialog for new actions
 
-| variable | value | description |
+| setting | value | description |
 | :--- | :--- | :--- |
 | `macShowDialog` | `true` or `false` | Whether to show the Options dialog when running on macOS. |
 | `iOSShowDialog` | `true` or `false` | Whether to show the Options dialog when running on iOS. |

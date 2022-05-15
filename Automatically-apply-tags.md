@@ -1,10 +1,10 @@
-The ‘Complete and Await Response’ command can apply the tags of the completed actions to the corresponding ‘waiting for’ actions. This can be selected in the Options dialog (press the ‘Option’ key when running the command) or made the automatic behaviour in the plug-in’s preferences.
+The ‘Complete and Await Response’ command can apply the tags of the completed actions to the corresponding ‘waiting for’ actions. This can be selected in the Options dialog (press the ‘Option’ key when running the command) or made the automatic behaviour in the plug-in’s settings.
 
-In the preferences, you can limit this to a specific set of tags in your OmniFocus tag hierarchy, so that only the tags which are relevant to ‘waiting for’ actions are applied.
+In the [settings](https://github.com/multigreg/autocar/wiki/Settings), you can limit this to a specific set of tags in your OmniFocus tag hierarchy, so that only the tags which are relevant to ‘waiting for’ actions are applied.
 
 For example, you might want to reapply only the tags for people or organisations, since they help identify from who you are awaiting a response. Other tags, which were useful only for performing the completed action (the request), are discarded.
 
-In the preferences, you can specify multiple tags or tag groups as the filter. For each tag group, the plug-in takes into account all the tags it contains (down to the lowest level in the tag hierarchy).
+In the settings, you can specify multiple tags or tag groups as the filter. For each tag group, the plug-in takes into account all the tags it contains (down to the lowest level in the tag hierarchy).
 
 # Example
 1. In settings, the ‘people’ and ‘businesses’ tag groups are specified as the filter:

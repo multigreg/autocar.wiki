@@ -12,7 +12,9 @@ The currently selected actions are marked as complete and corresponding actions 
 ## Run automatically or select options
 The ‘Complete and Await Response’ command runs automatically using the default options for the new actions (defined in the plug-in’s settings file).
 
-Hold down the ‘Option’ key to display the Options dialog for the new actions. (Due to a bug in OmniFocus for macOS at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key _before_ clicking on ‘Automation’ in the menu bar.)
+Hold down the ‘Option’ key to display the Options dialog for the new actions.
+
+On macOS, due to a bug in OmniFocus at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key _before_ clicking on ‘Automation’ in the menu bar. You can choose to add the ‘Complete and Await Reponse’ command to the OmniFocus toolbar to avoid this behaviour.
 [[https://github.com/multigreg/autocar/blob/main/Images/B1.png]]
 ## Automatically apply tags
 You can choose to apply the tags of the completed actions to the corresponding ‘waiting for’ actions.

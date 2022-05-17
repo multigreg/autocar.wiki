@@ -4,8 +4,8 @@ The plug-in’s settings control the behaviour of the ‘Complete and Await Resp
 - Right-click (or Control-click) on the plug-in file (`autocar.omnifocusjs`) and select ‘Show Package Contents’.
 - In the `Resources` folder, open the file `Autocar settings.txt` in a text editor.
 
-## On iOS
-The iOS Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the settings file. 
+## On iOS & iPadOS
+The Files app does not support opening package folders. Instead, the plug-in includes a command to save a copy of the settings file. 
 
 In OmniFocus:
 1) In Settings, enable ‘Developer Mode’.
@@ -14,7 +14,7 @@ In OmniFocus:
 `PlugIn.find("com.multigreg.omnifocus.autocar").library(“settingsLib").settingsFileSaveAs()`
 4) When the ’Save As’ sheet opens, navigate to the folder which contains the plug-in (file `autocar.omnifocusjs`).
 
-When the plug-in loads with OmniFocus (on both iOS and macOS), it will use the settings file present in the same folder as the plug-in; if it is not found it will use the settings file inside the plug-in package.
+When the plug-in loads with OmniFocus (on both iOS/iPadOS and macOS), it will use the settings file present in the same folder as the plug-in; if it is not found it will use the settings file inside the plug-in package.
 
 
 # List of settings
@@ -93,4 +93,5 @@ There are identical settings for due dates:
 | setting | value | description |
 | :--- | :--- | :--- |
 | `macShowDialog` | `true` or `false` | Whether to show the Options dialog when running on macOS. |
+| `iPadShowDialog` | `true` or `false` | Whether to show the Options dialog when running on iPadOS. |
 | `iOSShowDialog` | `true` or `false` | Whether to show the Options dialog when running on iOS. |

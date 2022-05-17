@@ -34,7 +34,7 @@ In [Settings](#Settings) you can turn this behaviour off and customise the forma
 The plug-in’s settings include rules for creating the name of a ‘waiting for’ action based on the keywords and tags present in the corresponding completed action. Any number of rules can be added and customised to individual workflows.
 
 By default, rules are included for:
-* making requests to other people (using the keywords ‘call’, ‘ask’, ‘email’, ‘message’, or the ‘call’ tag);
+* making requests to other people (using the keywords ‘call’, ‘phone’, ‘ask’, ‘email’, ‘message’, or the ‘call’ tag);
 * submitting items for approval (using the ’submit’ keyword or tag);
 * placing orders for delivery (using the ‘order’ keyword or tag);
 * the generic prefix ‘Waiting for response: ’ will be used if no keywords or tags are found. 

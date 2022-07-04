@@ -36,8 +36,8 @@ rule.usingTags(
 )
 ```
 ### Parameters
-1. Tags which specify ‘what’ type of request. Enter an array of tag names or tag IDs. The first matching tag of the action is used.
-2. Tags which specify ‘who’ the request is made to. Enter an array of tag names or tag IDs. Enter an array of tag names or tag IDs. The first matching tag of the action is used.
+1. Tags which specify ‘what’ type of request. Enter an array of tag names. The first matching tag of the action is used.
+2. Tags which specify ‘who’ the request is made to. Enter an array of tag names. The first matching tag of the action is used.
 3. The name of the ‘waiting for’ action when a ‘what’ tag is found but a ‘who’ tag is absent on the completed action.
 4. The name of the ‘waiting for’ action when a ‘what’ tag and a ‘who’ tag is found on the completed action.
 5. Whether to remove emoji symbols when inserting a tag name in a ‘waiting for’ action name. Enter `true` or `false`. Is `false` by default.

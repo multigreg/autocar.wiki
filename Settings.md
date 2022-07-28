@@ -25,7 +25,7 @@ When the plug-in loads with OmniFocus (on both iOS/iPadOS and macOS), it will us
 | `waitTagID` | a string | The OmniFocus ID of the tag. This can be found by using the ‘Copy as Link’ command on the tag. |
 | `waitTagName` | a string | The name of the tag, or part of the name. The nearest match will be used, using the same functionality as the tag selection control in OmniFocus. |
 
-The `waitTagID` value will be used in priority, if it is empty (`‘’`) the `waitTagName` value will be used instead. If both settings are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
+The `waitTagID` value will be used in priority, if it is empty (`""`) the `waitTagName` value will be used instead. If both settings are empty or no matching tags are found, the plug-in will create a tag called `waiting` by default.
 
 | setting | value | description |
 | :--- | :--- | :--- |

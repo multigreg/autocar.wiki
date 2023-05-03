@@ -11,7 +11,7 @@ In OmniFocus:
 1) In Settings, enable ‘Developer Mode’.
 2) On the Home screen, tap on the Automation icon and tap 'Automation Console’.
 3) Paste and run the following command:
-`PlugIn.find("com.multigreg.omnifocus.autocar").library(“settingsLib").settingsFileSaveAs()`
+`PlugIn.find("com.multigreg.omnifocus.autocar").library("settingsLib").settingsFileSaveAs()`
 4) When the ’Save As’ sheet opens, navigate to the folder which contains the plug-in (file `autocar.omnifocusjs`).
 
 When the plug-in loads with OmniFocus (on both iOS/iPadOS and macOS), it will use the settings file present in the same folder as the plug-in; if it is not found it will use the settings file inside the plug-in package.

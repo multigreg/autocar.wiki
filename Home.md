@@ -12,9 +12,7 @@ The currently selected actions are marked as complete and corresponding actions 
 ## Run automatically or select options
 The ‘Complete and Await Response’ command runs automatically using the default options for the new actions (defined in the plug-in’s settings file).
 
-Hold down the ‘Option’ key to display the Options dialog for the new actions.
-
-On macOS, due to a bug in OmniFocus at the time of writing, when using the menu it is necessary to hold down the ‘Option’ key _before_ clicking on ‘Automation’ in the menu bar. You can choose to add the ‘Complete and Await Reponse’ command to the OmniFocus toolbar to avoid this behaviour.
+Hold down the ‘Option’ key to display the Options dialog for the new actions (if this doesn’t work, try waiting a brief moment before releasing the Option key; it seems there is a noticeable delay before OmniFocus detects that the key is pressed).
 
 The plug-in has settings to make the Options dialog appear by default, separately on Mac, iPad, and iPhone ([see here](https://github.com/multigreg/autocar/wiki/Settings#showing-the-options-dialog-for-new-actions)). When these are enabled, the behaviour of the Option key is reversed: hold it down while running ‘Complete and Await Response’ to ignore the Options dialog and run the command automatically using the default options.
 
